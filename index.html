@@ -22,6 +22,8 @@ h2{font:700 1.4rem Georgia,serif;margin:0 0 12px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
 .card b{display:block;margin-bottom:4px}
 .card span{color:var(--muted);font-size:.95rem}
+.shots{display:flex;gap:12px;overflow-x:auto;padding-bottom:8px;scroll-snap-type:x mandatory}
+.shots img{height:420px;width:auto;border-radius:18px;border:1px solid var(--line);scroll-snap-align:start;flex:0 0 auto}
 ol{padding-left:20px}
 footer{border-top:1px solid var(--line);margin-top:24px;padding:24px 0 48px;color:var(--muted);font-size:.9rem}
 a{color:var(--accent)}
@@ -32,10 +34,20 @@ a{color:var(--accent)}
 <header>
   <h1>ClickAddCut</h1>
   <p class="tag">Make something worth watching. A free video and photo editor for Android.</p>
-  <!-- DOWNLOAD_LINK: replace the href below with your APK release link -->
-  <a class="btn" id="download" href="DOWNLOAD_LINK_HERE">Download APK</a>
+  <a class="btn" id="download" href="ClickAddCut-release.apk" download>Download APK</a>
   <p class="note">Free · Android 7.0+ · No account needed to edit</p>
 </header>
+
+<section>
+  <h2>See it in action</h2>
+  <div class="shots">
+    <img src="shot-home.jpg" alt="ClickAddCut home screen with New project button" loading="lazy">
+    <img src="shot-timeline.jpg" alt="ClickAddCut editor with timeline and tools" loading="lazy">
+    <img src="shot-effects.jpg" alt="ClickAddCut effects sheet with categories and live thumbnails" loading="lazy">
+    <img src="shot-filters.jpg" alt="ClickAddCut filters and adjust panel" loading="lazy">
+    <img src="shot-editor.jpg" alt="ClickAddCut empty project ready for video or photo" loading="lazy">
+  </div>
+</section>
 
 <section>
   <h2>What you can do</h2>
